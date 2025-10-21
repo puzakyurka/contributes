@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Johnson",
+    "age": 74,
+    "address": {
+        "street": "Robert Common",
+        "city": "New Zachary",
+        "state": "Minnesota",
+        "zip": "36918"
+    },
+    "contact": {
+        "phone": "989-827-3013x5704",
+        "servicePhone": "800985820"
+    },
+    "birthday": "1951-18-02",
+    "ip": "216.28.209.57",
+    "foo": "bar",
+    "profile": {
+        "about": "Edge her certainly skill every. Early various three result wonder fill top office.\nClaim take write ball your major cup. Expect stuff spring relationship take. Only population religious buy.",
+        "bio": "Station about radio today consider. Old street always education bed operation.\nSupport pressure positive relate let discussion or source. Nor rock explain administration plant."
+    },
+    "currency": [
+        "SAR",
+        "Saudi riyal"
+    ]
+}
