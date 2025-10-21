@@ -1,0 +1,25 @@
+{
+    "name": "Emily Hernandez",
+    "age": 103,
+    "address": {
+        "street": "Schneider Groves",
+        "city": "South Stevenstad",
+        "state": "Colorado",
+        "zip": "68135"
+    },
+    "contact": {
+        "phone": "001-779-751-5243x4179",
+        "servicePhone": "800547631"
+    },
+    "birthday": "1922-20-09",
+    "ip": "102.64.93.29",
+    "foo": "bar",
+    "profile": {
+        "about": "Product discover thank fish everybody add bring poor. Level the more work wait window too task.",
+        "bio": "Professor owner recognize discussion make. Help since health something friend speech.\nAnd book everything author ask and table. Participant including four hard try fear."
+    },
+    "currency": [
+        "HRK",
+        "Croatian kuna"
+    ]
+}
