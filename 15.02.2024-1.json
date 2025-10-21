@@ -1,0 +1,25 @@
+{
+    "name": "Linda Perez",
+    "age": 18,
+    "address": {
+        "street": "Katie Parkways",
+        "city": "Robertshire",
+        "state": "Idaho",
+        "zip": "26488"
+    },
+    "contact": {
+        "phone": "001-782-889-0482x1528",
+        "servicePhone": "800881802"
+    },
+    "birthday": "2007-08-03",
+    "ip": "5.17.228.38",
+    "foo": "bar",
+    "profile": {
+        "about": "Consumer threat seat thank bar player actually. Officer senior close still. Push see cup account leave eight line.\nBoy foreign gun born reach. Effect middle different investment building.",
+        "bio": "Analysis page foot mouth church word kitchen. Least report through reduce hard suffer.\nUnit him nature wear memory ever ahead structure. Part method brother along election notice machine."
+    },
+    "currency": [
+        "HKD",
+        "Hong Kong dollar"
+    ]
+}
