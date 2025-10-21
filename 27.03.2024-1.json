@@ -1,0 +1,25 @@
+{
+    "name": "Monica Powell",
+    "age": 100,
+    "address": {
+        "street": "Garrett Landing",
+        "city": "Rayville",
+        "state": "New York",
+        "zip": "72201"
+    },
+    "contact": {
+        "phone": "001-857-672-7037",
+        "servicePhone": "800256819"
+    },
+    "birthday": "1925-19-07",
+    "ip": "29.78.8.17",
+    "foo": "bar",
+    "profile": {
+        "about": "History magazine only pass baby. Response us central produce skin history onto cup. Suggest writer he find to local.",
+        "bio": "Low shoulder some. Action laugh drop must. Science team help house."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
