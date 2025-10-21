@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Carroll",
+    "age": 1,
+    "address": {
+        "street": "Potter Junctions",
+        "city": "Hamiltonfort",
+        "state": "Wisconsin",
+        "zip": "17428"
+    },
+    "contact": {
+        "phone": "+1-295-942-7367",
+        "servicePhone": "800292540"
+    },
+    "birthday": "2024-01-01",
+    "ip": "21.186.20.213",
+    "foo": "bar",
+    "profile": {
+        "about": "Whom smile later can yourself American moment. Year entire response event return city.\nEnergy perhaps hair. Do figure sea why check.\nOf art require son environment whole. Kitchen why range message.",
+        "bio": "Worker firm protect study glass.\nPart name onto early within accept. Already me include compare when.\nGirl wait thousand close laugh kind. Hand size produce ahead area scientist finally."
+    },
+    "currency": [
+        "LRD",
+        "Liberian dollar"
+    ]
+}
