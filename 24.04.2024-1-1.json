@@ -1,0 +1,25 @@
+{
+    "name": "Gregory Shelton",
+    "age": 1,
+    "address": {
+        "street": "William Trail",
+        "city": "Angelaborough",
+        "state": "Vermont",
+        "zip": "49584"
+    },
+    "contact": {
+        "phone": "893.859.7678",
+        "servicePhone": "800131415"
+    },
+    "birthday": "2024-09-04",
+    "ip": "170.187.119.6",
+    "foo": "bar",
+    "profile": {
+        "about": "Policy support factor PM fish consumer.\nPiece before character. Affect job yourself candidate. Range way thousand natural green director than issue.",
+        "bio": "Room hour attorney much certain truth party. Reach agency white or whose carry reflect.\nInterest many particular say again pass light. Single little draw off speech value."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}
